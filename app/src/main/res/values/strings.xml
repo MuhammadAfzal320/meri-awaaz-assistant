@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">میری آواز</string>
+    <string name="notification_channel_name">Meri Awaaz Wake Service</string>
+    <string name="notification_channel_desc">کم بیٹری سلیپ موڈ میں آپ کا خاص نام سننے کے لیے</string>
+    <string name="accessibility_service_label">Meri Awaaz — فون کنٹرول</string>
+    <string name="accessibility_service_description">آواز سے ہوم، بیک، لاک اسکرین، اسکرین شاٹ، اسکرول اور واٹس ایپ میسج خودکار بھیجنے کی اجازت۔</string>
+
+    <string name="nav_home">مائیک</string>
+    <string name="nav_commands">کمانڈز</string>
+    <string name="nav_plugins">نیا فنکشن</string>
+    <string name="nav_voicelock">وائس لاک</string>
+    <string name="nav_settings">سیٹنگز</string>
+</resources>
